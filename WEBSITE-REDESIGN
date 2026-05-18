@@ -1,0 +1,74 @@
+1. Heuristic Evaluation
+Objective
+
+Identify usability problems in the current website.
+
+Common Issues Found
+Confusing navigation
+Poor color contrast
+Small buttons and text
+Slow user flow
+Inconsistent design
+Non-responsive mobile layout
+Too much clutter on the homepage
+2. Usability Principles Used
+a) Visibility of System Status
+
+Users should always know what is happening.
+
+b) Consistency
+
+Maintain same colors, buttons, and typography across pages.
+
+c) Simplicity
+
+Reduce unnecessary elements for better focus.
+
+d) Mobile Responsiveness
+
+Website should work properly on desktop, tablet, and mobile devices.
+
+3. Mood Board Creation
+Visual Style
+Modern UI
+Minimal design
+Clean layout
+Soft shadows
+Rounded cards
+Attractive typography
+Color Palette Example
+Primary: Red 
+Secondary: White 
+Accent: Yellow 
+Text: Dark Gray 
+Typography
+Heading Font: Poppins Bold
+Body Font: Inter Regular
+4. Style Guide
+Buttons
+Rounded corners
+Bold text
+Hover effects
+Cards
+Soft shadow
+White background
+Clean spacing
+Icons
+Simple outline icons
+Consistent sizing
+5. High-Fidelity Mockup Screens
+Desktop Design
+Pages:
+Home Page
+Login Page
+Product/Service Page
+Cart/Checkout
+User Profile
+Mobile Design
+
+Responsive versions of:
+
+Home screen
+Navigation menu
+Product cards
+Checkout page
